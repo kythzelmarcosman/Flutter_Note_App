@@ -1,0 +1,7 @@
+flutter_launcher_icons:
+  image_path: "assets/Darkicon.png"
+  image_path_android: "assets/Darkicon.png"
+  image_path_ios: "assets/Darkicon.png"
+  android: true
+  ios: true
+  remove_alpha_ios: true
